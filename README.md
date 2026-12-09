@@ -7,7 +7,7 @@
 Systems-minded Software Quality Analyst with **2+ years of experience** building automated validation pipelines, structured API test suites, and end-to-end verification workflows using **Python**, **TypeScript**, and **SQL**.
 
 [![Email](https://img.shields.io/badge/Email-dhaduksapna161%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhaduksapna161@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Sapnadhaduk-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sapnadhaduk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sapna_Dhaduk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sapna-dhaduk-53a01b196)
 
 </div>
 
@@ -64,8 +64,8 @@ Systems-minded Software Quality Analyst with **2+ years of experience** building
 
 <div align="center">
 
-![Sapna's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sapnadhaduk&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sapnadhaduk&layout=compact&theme=tokyonight&hide_border=true)
+![Sapna's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sapnadhaduk&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sapnadhaduk&theme=tokyonight)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Sapnadhaduk&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
@@ -117,5 +117,6 @@ Systems-minded Software Quality Analyst with **2+ years of experience** building
 ## 📫 Connect with Me
 
 - **Email:** [dhaduksapna161@gmail.com](mailto:dhaduksapna161@gmail.com)
+- **LinkedIn:** [linkedin.com/in/sapna-dhaduk-53a01b196](https://www.linkedin.com/in/sapna-dhaduk-53a01b196)
 - **GitHub:** [github.com/Sapnadhaduk](https://github.com/Sapnadhaduk)
 - **Location:** Ahmedabad, Gujarat, India
